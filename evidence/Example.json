@@ -1,0 +1,62 @@
+{
+  "examples": {
+    "bare": {
+      "common": [],
+      "degrees": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "edges": 3,
+      "states": 8,
+      "components": [
+        8
+      ]
+    },
+    "Ogawa_Figure_1": {
+      "common": [
+        "26",
+        "35"
+      ],
+      "degrees": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "edges": 5,
+      "states": 8,
+      "components": [
+        8
+      ]
+    },
+    "saturated": {
+      "common": [
+        "13",
+        "15",
+        "35"
+      ],
+      "degrees": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "edges": 6,
+      "states": 2,
+      "components": [
+        1,
+        1
+      ]
+    }
+  },
+  "mass_three_fibres": 135,
+  "mass_three_states": 220
+}

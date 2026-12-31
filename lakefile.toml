@@ -1,0 +1,10 @@
+name = "switchGeometry"
+version = "1.0.0"
+defaultTargets = ["Solution", "Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["BoxCore", "BoxDistanceDef", "IsoCore", "IsoCriterion", "BoxBasics", "BoxMinDefs", "BoxFacts", "IsoAssembleLift", "IsoUpperDef", "BoxMinimalMix", "IsoRoute", "BoxDistance", "BoxDegrees", "BoxExtract", "IsoParts", "IsoAssemble", "BoxTransport", "BoxMinimal", "BoxArcs", "BoxRegularDef", "BoxOrder", "BoxRotate", "BoxWitness", "BoxCapacity", "BoxCut", "BoxClassify", "IsoSingleBase", "IsoTurn", "IsoCut", "IsoTurnArcs", "IsoSingle", "IsoLowerDef", "IsoPathParts", "IsoCancel", "IsoPathPartsJoin", "IsoSufficient", "IsoSplitInvariant", "IsoSplit", "BoxLift", "BoxNoSquare", "BoxWidths", "BoxHoleFill", "BoxHoleCross", "BoxHoleStep", "BoxHoleMatch", "BoxHole", "IsoFinite", "IsoLimits", "IsoFlipDef", "IsoFirst", "IsoParity", "IsoRestore", "IsoStrip", "IsoNoGain", "IsoMixed", "BoxSeparated", "BoxFinal", "BoxFigureDef", "BoxPrinted", "BoxSaturated", "BoxRepair", "Solution"]
+
+[[lean_lib]]
+name = "Challenge"

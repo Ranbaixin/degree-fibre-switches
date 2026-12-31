@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DegreeBox.finite_isometry",
+    "DegreeBox.mixed_isometry",
+    "DegreeBox.first_disconnection",
+    "DegreeBox.layer_consequences",
+    "DegreeBox.Figure.figure_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

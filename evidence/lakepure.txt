@@ -1,0 +1,2 @@
+Matched 5 theorem types and dependencies.
+No disallowed axioms reachable from #[DegreeBox.finite_isometry, DegreeBox.mixed_isometry, DegreeBox.first_disconnection, DegreeBox.layer_consequences, DegreeBox.Figure.figure_one].

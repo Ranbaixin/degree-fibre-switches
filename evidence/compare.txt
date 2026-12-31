@@ -1,0 +1,6 @@
+con-ron: accepted 1090 declarations, 5 axioms justified by the solution Solution.ndjson (4040 declarations accepted) (--verified)
+con-ron: theorem DegreeBox.finite_isometry justified by the solution
+con-ron: theorem DegreeBox.mixed_isometry justified by the solution
+con-ron: theorem DegreeBox.first_disconnection justified by the solution
+con-ron: theorem DegreeBox.layer_consequences justified by the solution
+con-ron: theorem DegreeBox.Figure.figure_one justified by the solution
